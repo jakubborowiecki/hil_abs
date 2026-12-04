@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="ab" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1F5FA6"/></marker>
+    <marker id="ag" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1B7A4B"/></marker>
+  </defs>
+  <rect width="900" height="490" fill="#fff"/>
+
+  <!-- polaczenia poziome (projekt - weryfikacja) -->
+  <g stroke="#888" stroke-width="1.3" stroke-dasharray="6 5" fill="none">
+    <line x1="260" y1="66" x2="640" y2="66"/>
+    <line x1="305" y1="176" x2="595" y2="176"/>
+    <line x1="350" y1="286" x2="550" y2="286"/>
+    <line x1="395" y1="396" x2="505" y2="396"/>
+  </g>
+  <g fill="#444" font-size="11" font-style="italic" text-anchor="middle">
+    <text x="450" y="58">porównanie z wymaganiami</text>
+    <text x="450" y="168">weryfikacja systemu</text>
+    <text x="450" y="278">weryfikacja na procesorze</text>
+    <text x="450" y="388">weryfikacja kodu</text>
+  </g>
+
+  <!-- ramie lewe: projektowanie -->
+  <g stroke="#1F5FA6" stroke-width="1.5" fill="#DCEBFA">
+    <rect x="30"  y="30"  width="230" height="72" rx="5"/>
+    <rect x="75"  y="140" width="230" height="72" rx="5"/>
+    <rect x="120" y="250" width="230" height="72" rx="5"/>
+    <rect x="165" y="360" width="230" height="72" rx="5"/>
+  </g>
+  <!-- ramie prawe: weryfikacja -->
+  <g stroke="#1B7A4B" stroke-width="1.5" fill="#D3EFDF">
+    <rect x="640" y="30"  width="230" height="72" rx="5"/>
+    <rect x="595" y="140" width="230" height="72" rx="5"/>
+    <rect x="550" y="250" width="230" height="72" rx="5"/>
+    <rect x="505" y="360" width="230" height="72" rx="5"/>
+  </g>
+
+  <!-- strzalki przeplywu -->
+  <g stroke="#1F5FA6" stroke-width="2" fill="none" marker-end="url(#ab)">
+    <line x1="145" y1="102" x2="189" y2="139"/>
+    <line x1="190" y1="212" x2="234" y2="249"/>
+    <line x1="235" y1="322" x2="279" y2="359"/>
+  </g>
+  <g stroke="#1B7A4B" stroke-width="2" fill="none" marker-end="url(#ag)">
+    <line x1="620" y1="360" x2="664" y2="323"/>
+    <line x1="665" y1="250" x2="709" y2="213"/>
+    <line x1="710" y1="140" x2="754" y2="103"/>
+  </g>
+
+  <!-- znacznik MiL -->
+  <g stroke="#5B3FA0" stroke-width="1.5">
+    <rect x="15" y="258" width="90" height="48" rx="5" fill="#E6E0F5"/>
+    <line x1="105" y1="282" x2="120" y2="282"/>
+  </g>
+  <g fill="#111" text-anchor="middle">
+    <text x="60" y="277" font-size="14" font-weight="bold">MiL</text>
+    <text x="60" y="296" font-size="11">test modelu</text>
+  </g>
+
+  <!-- znacznik: test obiektu HDL -->
+  <g stroke="#5B3FA0" stroke-width="1.5">
+    <rect x="8" y="372" width="147" height="48" rx="5" fill="#E6E0F5"/>
+    <line x1="155" y1="396" x2="165" y2="396"/>
+  </g>
+  <g fill="#111" text-anchor="middle">
+    <text x="81" y="391" font-size="12.5" font-weight="bold">Test obiektu HDL</text>
+    <text x="81" y="408" font-size="11">testbench, test na FPGA</text>
+  </g>
+
+  <!-- opisy: lewe -->
+  <g fill="#111" text-anchor="middle">
+    <text x="145" y="54" font-size="13" font-weight="bold">Wymagania na układ ABS</text>
+    <text x="145" y="73" font-size="11">skrócenie drogi hamowania,</text>
+    <text x="145" y="89" font-size="11">kontrola poślizgu kół</text>
+
+    <text x="190" y="164" font-size="13" font-weight="bold">Projekt systemu</text>
+    <text x="190" y="183" font-size="11">podział na obiekt i regulator,</text>
+    <text x="190" y="199" font-size="11">wybór platform i interfejsu</text>
+
+    <text x="235" y="274" font-size="13" font-weight="bold">Projekt algorytmu</text>
+    <text x="235" y="293" font-size="11">model w Simulinku:</text>
+    <text x="235" y="309" font-size="11">obiekt i regulator SMC</text>
+
+    <text x="280" y="384" font-size="13" font-weight="bold">Implementacja</text>
+    <text x="280" y="403" font-size="11">kod C (STM32),</text>
+    <text x="280" y="419" font-size="11">kod HDL (FPGA)</text>
+  </g>
+  <!-- opisy: prawe -->
+  <g fill="#111" text-anchor="middle">
+    <text x="755" y="54" font-size="13" font-weight="bold">Walidacja wyników</text>
+    <text x="755" y="73" font-size="11">zgodność z wymaganiami,</text>
+    <text x="755" y="89" font-size="11">porównanie z MiL</text>
+
+    <text x="710" y="164" font-size="14" font-weight="bold">HiL</text>
+    <text x="710" y="183" font-size="11">regulator na STM32,</text>
+    <text x="710" y="199" font-size="11">obiekt na FPGA, SPI</text>
+
+    <text x="665" y="274" font-size="14" font-weight="bold">PiL</text>
+    <text x="665" y="293" font-size="11">kod C na mikrokontrolerze,</text>
+    <text x="665" y="309" font-size="11">obiekt na komputerze (UART)</text>
+
+    <text x="620" y="384" font-size="14" font-weight="bold">SiL</text>
+    <text x="620" y="403" font-size="11">wygenerowany kod C</text>
+    <text x="620" y="419" font-size="11">działający na komputerze</text>
+  </g>
+
+  <!-- legenda -->
+  <line x1="30" y1="452" x2="870" y2="452" stroke="#ccc" stroke-width="1"/>
+  <g font-size="11" fill="#222">
+    <rect x="30" y="464" width="16" height="14" rx="3" fill="#DCEBFA" stroke="#1F5FA6" stroke-width="1.3"/>
+    <text x="54" y="476">projektowanie (lewe ramię)</text>
+    <rect x="270" y="464" width="16" height="14" rx="3" fill="#D3EFDF" stroke="#1B7A4B" stroke-width="1.3"/>
+    <text x="294" y="476">weryfikacja (prawe ramię)</text>
+    <rect x="510" y="464" width="16" height="14" rx="3" fill="#E6E0F5" stroke="#5B3FA0" stroke-width="1.3"/>
+    <text x="534" y="476">weryfikacja w trakcie projektowania (MiL, test obiektu HDL)</text>
+  </g>
+</svg>

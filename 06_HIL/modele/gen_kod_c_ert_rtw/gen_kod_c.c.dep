@@ -1,0 +1,170 @@
+gen_kod_c.c.o: D:/hil/gen_kod_c_ert_rtw/gen_kod_c.c \
+ D:/hil/gen_kod_c_ert_rtw/gen_kod_c.h D:/hil/gen_kod_c_ert_rtw/rtwtypes.h \
+ D:/hil/gen_kod_c_ert_rtw/rt_nonfinite.h \
+ D:/hil/gen_kod_c_ert_rtw/gen_kod_c_types.h \
+ D:/hil/gen_kod_c_ert_rtw/rtGetNaN.h \
+ D:/hil/gen_kod_c_ert_rtw/MW_target_hardware_resources.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/toolbox/shared/supportpackages/stm32/include/mw_stm32_board_header.h \
+ C:/Users/kubax/Documents/st/Core/Inc/main.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h \
+ C:/Users/kubax/Documents/st/Core/Inc/stm32g4xx_hal_conf.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h \
+ C:/Users/kubax/Documents/st/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h \
+ C:/Users/kubax/Documents/st/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g491xx.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/core_cm4.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_version.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_compiler.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_gcc.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/mpu_armv7.h \
+ C:/Users/kubax/Documents/st/Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dma.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dmamux.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_lpuart.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_rcc.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_bus.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_crs.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_system.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_exti.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_cortex.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_utils.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_pwr.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h \
+ C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h \
+ C:/Program\ Files/MATLAB/toolbox/target/shared/armcortexmbase/scheduler/include/SysTickScheduler.h \
+ C:/Program\ Files/MATLAB/toolbox/target/shared/armcortexmbase/scheduler/include/arm_cortex_m_multitasking.h \
+ D:/hil/gen_kod_c_ert_rtw/MW_target_hardware_resources.h \
+ D:/hil/gen_kod_c_ert_rtw/gen_kod_c_private.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/toolbox/target/supportpackages/arm_cortex_m_crl/crl/mw_cmsis.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_types.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_compiler.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_memory.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/none.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_types.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/utils.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/basic_math_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_memory.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/none.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/utils.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/interpolation_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/bayes_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/statistics_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/basic_math_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/fast_math_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/matrix_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/complex_math_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/statistics_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/controller_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/support_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/distance_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/matrix_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/svm_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/svm_defines.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/fast_math_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/transform_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/complex_math_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/filtering_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/support_functions.h \
+ C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/quaternion_math_functions.h \
+ D:/hil/gen_kod_c_ert_rtw/rtwtypes.h
+D:/hil/gen_kod_c_ert_rtw/gen_kod_c.h:
+D:/hil/gen_kod_c_ert_rtw/rtwtypes.h:
+D:/hil/gen_kod_c_ert_rtw/rt_nonfinite.h:
+D:/hil/gen_kod_c_ert_rtw/gen_kod_c_types.h:
+D:/hil/gen_kod_c_ert_rtw/rtGetNaN.h:
+D:/hil/gen_kod_c_ert_rtw/MW_target_hardware_resources.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/toolbox/shared/supportpackages/stm32/include/mw_stm32_board_header.h:
+C:/Users/kubax/Documents/st/Core/Inc/main.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h:
+C:/Users/kubax/Documents/st/Core/Inc/stm32g4xx_hal_conf.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h:
+C:/Users/kubax/Documents/st/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h:
+C:/Users/kubax/Documents/st/Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g491xx.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/core_cm4.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_version.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_compiler.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_gcc.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/mpu_armv7.h:
+C:/Users/kubax/Documents/st/Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dma.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_dmamux.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_lpuart.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_rcc.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_bus.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_crs.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_system.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_exti.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_cortex.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_utils.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_pwr.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_usart.h:
+C:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_ll_gpio.h:
+C:/Program\ Files/MATLAB/toolbox/target/shared/armcortexmbase/scheduler/include/SysTickScheduler.h:
+C:/Program\ Files/MATLAB/toolbox/target/shared/armcortexmbase/scheduler/include/arm_cortex_m_multitasking.h:
+D:/hil/gen_kod_c_ert_rtw/MW_target_hardware_resources.h:
+D:/hil/gen_kod_c_ert_rtw/gen_kod_c_private.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/toolbox/target/supportpackages/arm_cortex_m_crl/crl/mw_cmsis.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_types.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include/cmsis_compiler.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_memory.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/none.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_types.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/utils.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/basic_math_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/arm_math_memory.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/none.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/utils.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/interpolation_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/bayes_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/statistics_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/basic_math_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/fast_math_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/matrix_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/complex_math_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/statistics_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/controller_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/support_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/distance_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/matrix_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/svm_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/svm_defines.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/fast_math_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/transform_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/complex_math_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/filtering_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/support_functions.h:
+C:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp/quaternion_math_functions.h:
+D:/hil/gen_kod_c_ert_rtw/rtwtypes.h:

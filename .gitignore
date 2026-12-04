@@ -1,0 +1,52 @@
+# MATLAB / Simulink - pliki tymczasowe i kompilowane
+slprj/
+_build/
+*.slxc
+*.mex*
+*.autosave
+*.asv
+
+# wyniki kompilacji
+*.o
+*.obj
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lib
+*.exe
+*.pdb
+Debug/
+Release/
+
+# Vivado
+*.sim/
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.wdb
+*.jou
+*.log
+.Xil/
+
+# Word - pliki blokady
+~$*
+*.tmp
+
+# materialy cudze
+nexys4ddr_rm.pdf
+artykul_naukowy*.pdf
+
+# raporty i metadane generatora kodu
+_htmllib/
+tmwinternal/
+*.dmr
+*.dcp
+
+# robocza kopia z uwagami
+szkic_pracy_uwagi.docx

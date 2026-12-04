@@ -1,0 +1,20 @@
+-ID:/ABS/02_SIL
+-ID:/ABS/02_SIL/solo_reg_hil_ert_rtw
+-I"C:/Program Files/MATLAB/extern/include"
+-I"C:/Program Files/MATLAB/simulink/include"
+-I"C:/Program Files/MATLAB/rtw/c/src"
+-I"C:/Program Files/MATLAB/rtw/c/src/ext_mode/common"
+-I"C:/Program Files/MATLAB/rtw/c/ert"
+-I"C:/Program Files/MATLAB/toolbox/target/shared/armcortexmbase/scheduler/include"
+-I"C:/Program Files/MATLAB/rtw/c/src/ext_mode/serial"
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/toolbox/shared/supportpackages/stm32/include
+-I"C:/Program Files/MATLAB/toolbox/target/shared/svd/common/include"
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis.instrset/CMSIS/Core/Include
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include
+-IC:/ProgramData/MATLAB/SupportPackages/R2025b/3P.instrset/cmsis_dsp.instrset/Include/dsp
+-IC:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc
+-IC:/Users/kubax/Documents/st/Drivers/STM32G4xx_HAL_Driver/Inc/Legacy
+-IC:/Users/kubax/Documents/st/Drivers/CMSIS/Device/ST/STM32G4xx/Include
+-IC:/Users/kubax/Documents/st/Drivers/CMSIS/Include
+-IC:/Users/kubax/Documents/st/Core/Inc
+-I../Core/Inc

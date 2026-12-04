@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="466" viewBox="0 0 900 466" font-family="Arial, Helvetica, sans-serif" font-size="13.5">
+  <rect width="900" height="466" fill="#fff"/>
+  <rect x="5" y="5" width="890" height="40" fill="#ececec"/>
+  <rect x="5" y="409" width="890" height="52" fill="#f6f6f6"/>
+  <g stroke="#000" stroke-width="1" fill="none">
+    <line x1="5" y1="5" x2="895" y2="5" stroke-width="1.8"/>
+    <line x1="5" y1="45" x2="895" y2="45" stroke-width="1.4"/>
+    <line x1="5" y1="97" x2="895" y2="97"/>
+    <line x1="5" y1="149" x2="895" y2="149"/>
+    <line x1="5" y1="201" x2="895" y2="201"/>
+    <line x1="5" y1="253" x2="895" y2="253"/>
+    <line x1="5" y1="305" x2="895" y2="305"/>
+    <line x1="5" y1="357" x2="895" y2="357"/>
+    <line x1="5" y1="409" x2="895" y2="409" stroke-width="1.4"/>
+    <line x1="5" y1="461" x2="895" y2="461" stroke-width="1.8"/>
+    <line x1="5" y1="5" x2="5" y2="461"/>
+    <line x1="175" y1="5" x2="175" y2="461"/>
+    <line x1="535" y1="5" x2="535" y2="461"/>
+    <line x1="895" y1="5" x2="895" y2="461"/>
+  </g>
+  <g fill="#000" font-weight="bold">
+    <text x="13" y="31">Cecha</text>
+    <text x="13" y="76">Sposób działania</text>
+    <text x="13" y="128">Czas wykonania</text>
+    <text x="13" y="180">Arytmetyka</text>
+    <text x="13" y="232">Funkcje exp, log</text>
+    <text x="13" y="284">Programowanie</text>
+    <text x="13" y="336">Zmiana projektu</text>
+    <text x="13" y="388">Zastosowanie</text>
+    <text x="13" y="440">W niniejszej pracy</text>
+  </g>
+  <g fill="#000" text-anchor="middle" font-weight="bold">
+    <text x="355" y="31">FPGA</text>
+    <text x="715" y="31">Mikrokontroler</text>
+  </g>
+  <g fill="#000" text-anchor="middle">
+    <text x="355" y="67">przetwarzanie równoległe, własny układ</text>
+    <text x="355" y="85">cyfrowy opisany w HDL</text>
+    <text x="715" y="67">wykonanie programu sekwencyjnie,</text>
+    <text x="715" y="85">instrukcja po instrukcji</text>
+
+    <text x="355" y="119">deterministyczny, znany z dokładnością</text>
+    <text x="355" y="137">do cyklu zegara</text>
+    <text x="715" y="128">zależy od przerwań i obciążenia procesora</text>
+
+    <text x="355" y="171">zwykle stałoprzecinkowa</text>
+    <text x="355" y="189">(zmiennoprzecinkowa jest kosztowna)</text>
+    <text x="715" y="180">zmiennoprzecinkowa dzięki FPU (single)</text>
+
+    <text x="355" y="232">zastępowane tablicami LUT</text>
+    <text x="715" y="232">gotowe funkcje biblioteczne</text>
+
+    <text x="355" y="284">HDL (Verilog, VHDL), synteza i implementacja</text>
+    <text x="715" y="284">język C, kompilacja</text>
+
+    <text x="355" y="336">dłuższa (ponowna synteza i implementacja)</text>
+    <text x="715" y="336">szybka (rekompilacja i wgranie)</text>
+
+    <text x="355" y="388">szybkie przetwarzanie w czasie rzeczywistym</text>
+    <text x="715" y="388">sterowanie o umiarkowanej szybkości</text>
+
+    <text x="355" y="440">obiekt (Artix-7, Nexys 4 DDR)</text>
+    <text x="715" y="440">regulator (STM32G491RE)</text>
+  </g>
+</svg>

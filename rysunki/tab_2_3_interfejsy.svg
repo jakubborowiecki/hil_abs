@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" font-family="Arial, Helvetica, sans-serif" font-size="13.5">
+  <rect width="900" height="520" fill="#fff"/>
+  <rect x="5" y="5" width="890" height="40" fill="#ececec"/>
+  <rect x="5" y="461" width="890" height="52" fill="#f6f6f6"/>
+  <g stroke="#000" stroke-width="1" fill="none">
+    <line x1="5" y1="5" x2="895" y2="5" stroke-width="1.8"/>
+    <line x1="5" y1="45" x2="895" y2="45" stroke-width="1.4"/>
+    <line x1="5" y1="97" x2="895" y2="97"/>
+    <line x1="5" y1="149" x2="895" y2="149"/>
+    <line x1="5" y1="201" x2="895" y2="201"/>
+    <line x1="5" y1="253" x2="895" y2="253"/>
+    <line x1="5" y1="305" x2="895" y2="305"/>
+    <line x1="5" y1="357" x2="895" y2="357"/>
+    <line x1="5" y1="409" x2="895" y2="409"/>
+    <line x1="5" y1="461" x2="895" y2="461" stroke-width="1.4"/>
+    <line x1="5" y1="513" x2="895" y2="513" stroke-width="1.8"/>
+    <line x1="5" y1="5" x2="5" y2="513"/>
+    <line x1="155" y1="5" x2="155" y2="513"/>
+    <line x1="340" y1="5" x2="340" y2="513"/>
+    <line x1="525" y1="5" x2="525" y2="513"/>
+    <line x1="710" y1="5" x2="710" y2="513"/>
+    <line x1="895" y1="5" x2="895" y2="513"/>
+  </g>
+  <g fill="#000" font-weight="bold">
+    <text x="13" y="31">Cecha</text>
+    <text x="13" y="76">Rodzaj transmisji</text>
+    <text x="13" y="128">Linie sygnałowe</text>
+    <text x="13" y="180">Topologia</text>
+    <text x="13" y="232">Typowa prędkość</text>
+    <text x="13" y="284">Dupleks</text>
+    <text x="13" y="336">Wykrywanie błędów</text>
+    <text x="13" y="388">Dodatkowy sprzęt</text>
+    <text x="13" y="440">Zastosowanie</text>
+    <text x="13" y="492">W niniejszej pracy</text>
+  </g>
+  <g fill="#000" text-anchor="middle" font-weight="bold">
+    <text x="248" y="31">UART</text>
+    <text x="433" y="31">SPI</text>
+    <text x="618" y="31">I2C</text>
+    <text x="803" y="31">CAN</text>
+  </g>
+  <g fill="#000" text-anchor="middle">
+    <text x="248" y="67">asynchroniczna</text>
+    <text x="248" y="85">(bez linii zegara)</text>
+    <text x="433" y="67">synchroniczna</text>
+    <text x="433" y="85">(linia zegara SCLK)</text>
+    <text x="618" y="67">synchroniczna</text>
+    <text x="618" y="85">(linia zegara SCL)</text>
+    <text x="803" y="67">asynchroniczna,</text>
+    <text x="803" y="85">magistrala różnicowa</text>
+
+    <text x="248" y="128">2 (TX, RX)</text>
+    <text x="433" y="119">4 (SCLK, MOSI,</text>
+    <text x="433" y="137">MISO, CS)</text>
+    <text x="618" y="128">2 (SDA, SCL)</text>
+    <text x="803" y="128">2 (CAN_H, CAN_L)</text>
+
+    <text x="248" y="180">punkt–punkt</text>
+    <text x="433" y="180">master–slave</text>
+    <text x="618" y="171">master–slave,</text>
+    <text x="618" y="189">adresowanie urządzeń</text>
+    <text x="803" y="171">wiele urządzeń</text>
+    <text x="803" y="189">na wspólnej magistrali</text>
+
+    <text x="248" y="232">do ok. 1–4 Mbit/s</text>
+    <text x="433" y="223">od kilku do</text>
+    <text x="433" y="241">kilkudziesięciu Mbit/s</text>
+    <text x="618" y="232">100 kbit/s – 1 Mbit/s</text>
+    <text x="803" y="223">do 1 Mbit/s</text>
+    <text x="803" y="241">(CAN FD: kilka Mbit/s)</text>
+
+    <text x="248" y="284">full duplex</text>
+    <text x="433" y="284">full duplex</text>
+    <text x="618" y="284">half duplex</text>
+    <text x="803" y="284">half duplex</text>
+
+    <text x="248" y="327">opcjonalny bit</text>
+    <text x="248" y="345">parzystości</text>
+    <text x="433" y="327">brak w sprzęcie</text>
+    <text x="433" y="345">(CRC programowo)</text>
+    <text x="618" y="327">bit potwierdzenia</text>
+    <text x="618" y="345">(ACK)</text>
+    <text x="803" y="327">CRC i obsługa błędów</text>
+    <text x="803" y="345">w sprzęcie</text>
+
+    <text x="248" y="388">brak</text>
+    <text x="433" y="388">brak</text>
+    <text x="618" y="388">rezystory podciągające</text>
+    <text x="803" y="379">transceiver i</text>
+    <text x="803" y="397">kontroler CAN</text>
+
+    <text x="248" y="431">komunikacja z</text>
+    <text x="248" y="449">komputerem, diagnostyka</text>
+    <text x="433" y="431">układy na jednej płytce</text>
+    <text x="433" y="449">(pamięci, FPGA)</text>
+    <text x="618" y="431">wolne układy na płytce</text>
+    <text x="618" y="449">(czujniki, zegary RTC)</text>
+    <text x="803" y="431">sieć sterowników</text>
+    <text x="803" y="449">w pojeździe</text>
+
+    <text x="248" y="483">rejestracja danych</text>
+    <text x="248" y="501">i PiL</text>
+    <text x="433" y="483">łącze STM32–FPGA</text>
+    <text x="433" y="501">w HiL</text>
+    <text x="618" y="492">niewykorzystany</text>
+    <text x="803" y="492">niewykorzystany</text>
+  </g>
+</svg>
