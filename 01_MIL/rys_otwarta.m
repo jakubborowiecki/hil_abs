@@ -42,9 +42,10 @@ grid on; xlim([0 xk])
 ylabel('[m/s^2]'); title('Opóźnienie pojazdu')
 
 subplot(5,1,5)
-plot(out.TB_f_zad.Time, squeeze(out.TB_f_zad.Data), 'k:', 'LineWidth', 1.2); hold on
+plot(out.TB_f_zad.Time, squeeze(out.TB_f_zad.Data), ':', 'Color', cf, 'LineWidth', 1.2); hold on
+plot(out.TB_r_zad.Time, squeeze(out.TB_r_zad.Data), ':', 'Color', cr, 'LineWidth', 1.2)
 plot(out.TB_f_zac.Time, squeeze(out.TB_f_zac.Data), '-',  'Color', cf, 'LineWidth', 1.5)
 plot(out.TB_r_zac.Time, squeeze(out.TB_r_zac.Data), '--', 'Color', cr, 'LineWidth', 1.5)
-grid on; xlim([0 xk]); ylim([0 12000]); yticks(0:4000:8000)
+grid on; xlim([0 xk]); ylim([0 14000]); yticks(0:4000:8000)
 ylabel('T_B [N·m]'); xlabel('t [s]'); title('Momenty hamujące')
-legend('zadany', 'przód', 'tył', 'Location', 'northeast', 'Orientation', 'horizontal')
+legend('zadany przód', 'zadany tył', 'przód', 'tył', 'Location', 'northeast', 'NumColumns', 2)
