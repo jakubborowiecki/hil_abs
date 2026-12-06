@@ -38,7 +38,7 @@ legend('przód', 'tył', 'Location', 'northeast', 'Orientation', 'horizontal')
 
 subplot(5,1,4)
 plot(out.v_prim.Time, -squeeze(out.v_prim.Data), 'k', 'LineWidth', 1.5)
-grid on; xlim([0 xk])
+grid on; xlim([0 xk]); ylim([0 12]);
 ylabel('[m/s^2]'); title('Opóźnienie pojazdu')
 
 subplot(5,1,5)

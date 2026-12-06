@@ -64,7 +64,7 @@ m3 = (mf * hf + ms * hs + mr * hr) / (a+b); % wspolczynnik transferu masy: okres
 
 v_safe_sw = 1.5;   % predkosc po ktorej wylacza sie abs i zaczyna dzialac regulator P
 v_safe = 0.5;   % zabezpieczenie aby nie dzielic przez 0
-Kp_low = 700;   % regulator P, awaryjne hamowanie
+Kp_low = 700;   % regulator P, awaryjne hamowanie bylo 700
 
 regulator_on = 1; % 1-praca z regulator, 0 - praca bez regulatora
 
