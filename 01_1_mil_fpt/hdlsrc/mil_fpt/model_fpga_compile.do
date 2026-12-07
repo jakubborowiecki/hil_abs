@@ -1,5 +1,7 @@
 vlib work
 vlog  model_fpga_tc.v
+vlog  filtr_hamulca_f.v
+vlog  filtr_hamulca_r.v
 vlog  Subsystem.v
 vlog  lambda_front_FixPt.v
 vlog  lambda_front.v

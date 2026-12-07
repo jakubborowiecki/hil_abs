@@ -11,11 +11,12 @@ create_clock -add -name sys_clk_pin -period 10.00 -waveform {0 5} [get_ports clk
 # --- czasy: obiekt liczy jedna probke co 256 impulsow clock enable ---
 # Impulsy ce pojawiaja sie co 47 lub 48 taktow 100 MHz. Wszystkie rejestry obiektu (u_plant) i rejestr
 # tb_ce zmieniaja sie tylko na ce, wiec sciezki miedzy nimi maja co najmniej 47 taktow (470 ns).
-set plant_regs [get_cells -hierarchical -filter {NAME =~ u_plant/* && REF_NAME =~ FD*}]
-set tb_regs    [get_cells -hierarchical -filter {NAME =~ tb_ce_*}]
-set disp_regs  [get_cells -hierarchical -filter {NAME =~ v_disp_reg* || NAME =~ w_disp_reg*}]
-set_multicycle_path -setup 47 -from [concat $plant_regs $tb_regs] -to [concat $plant_regs $disp_regs]
-set_multicycle_path -hold  46 -from [concat $plant_regs $tb_regs] -to [concat $plant_regs $disp_regs]
+# (bez polecenia concat: pliki XDC go nie obsluguja i Vivado pomijalo wtedy obie linie)
+# migawka SPI (u_spi/snap_frame) i licznik u_spi/seq tez zmieniaja sie tylko na impulsie ce_out
+set src_regs [get_cells -hierarchical -filter {(NAME =~ u_plant/* || NAME =~ tb_ce_* || NAME =~ u_spi/seq_reg*) && REF_NAME =~ FD*}]
+set dst_regs [get_cells -hierarchical -filter {(NAME =~ u_plant/* || NAME =~ v_disp_reg* || NAME =~ w_disp_reg* || NAME =~ u_spi/snap_frame_reg*) && REF_NAME =~ FD*}]
+set_multicycle_path -setup 47 -from $src_regs -to $dst_regs
+set_multicycle_path -hold  46 -from $src_regs -to $dst_regs
 
 # przycisk CPU RESET (aktywny niski)
 set_property -dict { PACKAGE_PIN C12 IOSTANDARD LVCMOS33 } [get_ports cpu_resetn]

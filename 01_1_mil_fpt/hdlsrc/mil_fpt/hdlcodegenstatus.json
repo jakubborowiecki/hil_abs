@@ -67,6 +67,8 @@
   },
   "GenFileList": [
     "model_fpga_tc.v",
+    "filtr_hamulca_f.v",
+    "filtr_hamulca_r.v",
     "Subsystem.v",
     "lambda_front_FixPt.v",
     "lambda_front.v",
@@ -87,10 +89,10 @@
     },
     "ModelStructuralChecksum": {
       "Value": [
-        3753188870,
-        1383615777,
-        3107043490,
-        4055666437
+        2021525590,
+        2586435450,
+        921952431,
+        1522020771
       ],
       "MarkedUnique": false
     },
@@ -101,7 +103,7 @@
     "TopModelNonStructuralData": {
       "SimulationMode": "normal",
       "StartTime": "0.0",
-      "StopTime": "4",
+      "StopTime": "6",
       "SolverType": "Fixed-step",
       "Solver": "FixedStepDiscrete"
     },
@@ -206,10 +208,10 @@
     0
   ],
   "ResourceSummary": {
-    "multipliers": 16,
-    "addersSubtractors": 85,
-    "registers": 6,
-    "oneBitRegisters": 106,
+    "multipliers": 18,
+    "addersSubtractors": 89,
+    "registers": 8,
+    "oneBitRegisters": 170,
     "rams": 0,
     "multiplexers": 63,
     "IOBits": 132,
