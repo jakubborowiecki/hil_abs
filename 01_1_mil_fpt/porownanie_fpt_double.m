@@ -38,7 +38,7 @@ fprintf('omega_r * R [m/s]    %.4f\n', max(abs(wr_f - wr_d)))
 fprintf('lambda_f    [-]      %.4f\n', max(abs(lf_f(ok) - lf_d(ok))))
 fprintf('lambda_r    [-]      %.4f\n', max(abs(lr_f(ok) - lr_d(ok))))
 
-% rysunek
+% rysunek1
 cf = [0.00 0.45 0.74];   cr = [0.85 0.33 0.10];
 figure; try, theme(gcf,'light'); catch, end
 set(gcf, 'WindowStyle','normal', 'Units','centimeters', 'Position',[3 1 16 20])
